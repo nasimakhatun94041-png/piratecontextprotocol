@@ -100,7 +100,7 @@ Open https://pcp.cx/try and set up a PCP server on localhost.
 Verify that it works and show me how to access it.
 ```
 
-[Installation guide](https://pcp.cx/try#install) · [Docker](docs/deployment/docker.md) · [Server source](https://pcp.cx/try/pcp_server-0.5.10.tar.gz) · [Temporary workspace source](https://pcp.cx/try/pcp-temporary-workspace.zip)
+[Installation guide](https://pcp.cx/try#install) · [Docker](docs/deployment/docker.md) · [Server source](https://pcp.cx/try/pcp_server-0.5.10.tar.gz) · [Temporary workspace source](https://pcp.cx/try/pcp-temporary-workspace.zip) · [Application interface guide](docs/applications/application-interface.md)
 
 <details>
 <summary>Run the dashboard and MCP editor from this checkout (Python 3.11+)</summary>
